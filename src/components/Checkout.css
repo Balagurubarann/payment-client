@@ -1,0 +1,146 @@
+.checkout-container {
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: none;
+  background-color: #f0f8ff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.shipping-details {
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  background-color: #eaf4ff;
+  border-radius: 10px;
+  border-left: 4px solid #1e3a8a;
+}
+
+.cart-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 1.5rem;
+  font-size: 16px;
+}
+
+.cart-list li {
+  margin-bottom: 8px;
+  padding: 6px 0;
+  border-bottom: 1px dashed #ccc;
+}
+
+.checkout-btn {
+  padding: 12px 24px;
+  background-color: #1e3a8a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background-color: #162f6a;
+}
+
+.pencil {
+  cursor: pointer;
+}
+
+.shipping-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.shipping-form input,
+.shipping-form textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  font-size: 16px;
+}
+
+.payment-heading {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+}
+
+.payment-options {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1.5rem;
+  background-color: #f8fbff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.payment-option {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  min-width: 320px;
+  text-align: center;
+}
+
+.payment-divider {
+  font-weight: 600;
+  color: #444;
+  font-size: 1.1rem;
+  margin: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: auto;
+  position: relative;
+  padding: 0 10px;
+}
+
+.gpay-button-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+
+  .payment-option {
+    min-width: 100%;
+  }
+
+  .payment-divider::before,
+  .payment-divider::after {
+    display: none;
+  }
+
+}
+
+.payment-heading {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+}
+
+.payment-options {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: center;
+  gap: 1.5rem;
+  background-color: #f8fbff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  flex-wrap: wrap;
+}
